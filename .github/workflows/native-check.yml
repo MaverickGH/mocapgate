@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install uv==0.12.19
+      - run: python -m pip install uv==0.13.4
       - run: uv python install 3.12.13
       - run: uv run --python 3.12.13 --no-project python tests/test_bundle.py .
       - run: uv run --python 3.12.13 --no-project python -m unittest discover tests

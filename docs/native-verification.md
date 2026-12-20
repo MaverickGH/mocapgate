@@ -1,6 +1,6 @@
 # Native verification · 2026-10-04
 
-Targets: macOS ARM64, macOS Intel x64, Windows x64 and Linux x64. CPython 3.12.13, Cython 3.3.0, uv 0.12.19.
+Targets: macOS ARM64, macOS Intel x64, Windows x64 and Linux x64. CPython 3.12.13, Cython 3.3.0, uv 0.13.4.
 Independent native CI builds and unpacked-package tests passed on all four targets.
 
 | Check | Result |

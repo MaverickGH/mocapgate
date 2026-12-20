@@ -1,8 +1,8 @@
 {
   "python": "3.12.13",
-  "uv": "0.12.19",
+  "uv": "0.13.4",
   "cython": "3.3.0",
-  "setuptools": "84.0.0",
+  "setuptools": "84.1.0",
   "modules": {
     "cli": "mocapgate.py",
     "server": "apps/studio/server.py",
